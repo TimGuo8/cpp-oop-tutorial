@@ -1,0 +1,66 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+*.out
+*.app
+main
+a.out
+
+# 调试文件
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# 编译器生成的文件
+*.d
+*.gch
+*.pch
+
+# IDE 和编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+
+# 构建目录
+build/
+bin/
+obj/
+out/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Windows 特定
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS 特定
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux 特定
+.directory
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar

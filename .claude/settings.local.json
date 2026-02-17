@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make clean)",
+      "Bash(make)",
+      "Bash(g++ -std=c++11 -Wall -Wextra -c Point.cpp)",
+      "Bash(g++ -std=c++11 -Wall -Wextra -c main.cpp)",
+      "Bash(g++ -std=c++11 -Wall -Wextra -o main Point.o main.o)",
+      "Bash(where make)",
+      "Bash(where mingw32-make)",
+      "Bash(where g++)",
+      "Bash(ls -la chapter01_classes_basics/examples/*/)",
+      "Bash(g++ -std=c++11 -Wall -Wextra -g -c Point.cpp -o Point.o)"
+    ]
+  }
+}
